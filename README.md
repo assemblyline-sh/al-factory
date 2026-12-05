@@ -2,9 +2,11 @@
 
 > **Deprecated and archived.** Use these instead:
 >
-> - **Run a step:** `npx factory steps run <slug>`, which ships with
->   [`@assemblyline/lib-factory`](https://github.com/assemblyline-sh/lib-factory) in every
->   factory repo. `steps list` and `stations update-step-metadata` moved there too.
+> - **Run a station locally:** `npx factory stations run <CODE>`, and `npx factory stations list`,
+>   which ship with [`@assemblyline/lib-factory`](https://github.com/assemblyline-sh/lib-factory)
+>   in every factory repo. See [the factory command](https://assemblyline.sh/docs/reference/factory-command).
+> - **Station definitions:** [`al-orc`](https://github.com/assemblyline-sh/al-orc) and the
+>   Orchestrator's UI.
 > - **Bins, workpieces and processes:**
 >   [`al-control`](https://github.com/assemblyline-sh/al-control)
 >   (`npm install -g @assemblyline/al-control`). In a factory repo, `al-control lines status -f .`
